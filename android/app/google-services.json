@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "844459302033",
+    "firebase_url": "https://fir-1bcea-default-rtdb.firebaseio.com",
+    "project_id": "fir-1bcea",
+    "storage_bucket": "fir-1bcea.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:844459302033:android:911922ac85d46c6f71b330",
+        "android_client_info": {
+          "package_name": "com.example.chat_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA8O_WVWA8aC5rus9AGkEEOzasmXPtiwwY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:844459302033:android:5879cf9f8b01ec6271b330",
+        "android_client_info": {
+          "package_name": "com.example.practice"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA8O_WVWA8aC5rus9AGkEEOzasmXPtiwwY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
